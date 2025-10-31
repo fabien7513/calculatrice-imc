@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice IMC</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Calculatrice IMC</h1>
+    </header>
+
+    <main>
+        <section>
+            <section class="imageimc">
+                <div>
+
+                    <img src="assets/img/IMC img.png" alt="IMG">
+
+                </div>
+
+            </section>
+
+            <section class="container">
+
+                <div class="inputContainer">
+                    <div>
+                        <label for="numberOne"><b>Poids</b></label>
+                        <br>
+                        <input id="numberOne" placeholder="kg" type="text">
+                    </div>
+                    <div>
+                        <label for="numberTwo"><b>Taille</b></label>
+                        <br>
+                        <input id="numberTwo" placeholder="m" type="text">
+                    </div>
+                </div>
+
+                <div>
+                    <p>Indiquez votre poids (kg) et taille (en cm) pour calculer votre Indice de Masse Corporelle</p>
+                </div>
+
+                <div class="btn-container">
+                    <button onclick="imc()">Valider</button>
+                </div>
+
+            </section>
+
+
+        </section>
+
+        <div>
+            <article class="result">
+
+                <p id ="resultNumber"> Résultat :  </p>
+                <p id="resultSentence"></p>
+            </article>
+        </div>
+
+
+    </main>
+<script src="./assets/scripts/main.js"></script>
+</body>
+
+</html>
