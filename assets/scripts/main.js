@@ -19,21 +19,21 @@ function imc() {
 
 
     if (result < 18.5) {
-        resultSentence.textContent = "Maigre"
+        resultSentence.textContent = "Poids insuffisant, veuillez contacter votre médecin"
 
     } else if (result > 19 && result< 25) {
-        resultSentence.textContent = "Normal"
+        resultSentence.textContent = "Votre IMC est Normal"
         
 
     } else if (result > 26 && result < 30) {
-        resultSentence.textContent = " Vous êtes en Surpoids"
+        resultSentence.textContent = " Vous êtes en Surpoids, veuillez contacter votre médecin"
         
 
     } else if (result > 31 && result < 40) {
-        resultSentence.textContent = "Obésité Modéré"
+        resultSentence.textContent = "Obésité Modéré, veuillez contacter votre médecin"
 
     } else {
-        resultSentence.textContent = "Obésité Sévère"
+        resultSentence.textContent = "Obésité Sévère, veuillez contacter votre médecin"
 
     }
     
