@@ -6,7 +6,6 @@ let resultSentence = document.querySelector("#resultSentence")
 
 function imc() {
     let result = parseFloat(inputWeight.value) / (parseFloat(inputTaille.value) * parseFloat(inputTaille.value))
-    console.log(isNaN(inputTaille.value));
 
     // isNAN pour indiquer "erreur"
     if (isNaN(inputWeight.value) || isNaN(inputTaille.value) || inputTaille.value < 0 || inputWeight.value < 0 || isNaN(result)) {
